@@ -1,30 +1,31 @@
 <h1 align="center">Swarm Proof</h1>
-<p align="center"><strong>Trust infrastructure for the agent economy.</strong></p>
-<p align="center"><em>Software is increasingly consumed by agents, not humans. Swarm Proof builds the open-source tooling that makes that safe — before real agents (and real money) arrive.</em></p>
+<p align="center"><strong>Open-source reliability infrastructure for autonomous AI agents.</strong></p>
+<p align="center"><em>Evaluating, bounding, and learning from real agent failures — before autonomous systems meet production money and data.</em></p>
 
 ---
 
-## The toolkit
+## Public repositories
 
-*What happens when autonomous agents meet real systems and real money — and how do we make it safe?*
+| Project | Focus | License |
+| --- | --- | --- |
+| [**awesome-agent-reliability**](https://github.com/swarmproof/awesome-agent-reliability) | Curated field map of agent reliability: taxonomies, evals, simulation, isolation, recovery, cost controls, benchmarks, incidents, and standards | CC0-1.0 / Apache-2.0 |
+| [**agent-postmortems**](https://github.com/swarmproof/agent-postmortems) ([site](https://swarmproof.github.io/agent-postmortems/)) | Structured public database of AI-agent failures (realized incidents and demonstrated hazards) with a versioned reporting schema and JSON/RSS feeds | Apache-2.0 / CC-BY-4.0 |
+| [**costbomb**](https://github.com/swarmproof/costbomb) | Denial-of-wallet fuzzing for AI agents — hunts inputs that trigger runaway spend and gates CI on cost regressions | Apache-2.0 |
+| [**exactly-once**](https://github.com/swarmproof/exactly-once) | Idempotency middleware for agent side-effects so payments, emails, and external writes execute at most once | MIT |
 
-| Project | What it does |
-| --- | --- |
-| [**awesome-agent-reliability**](https://github.com/swarmproof/awesome-agent-reliability) | Reliability engineering for autonomous AI agents: evaluating, stress-testing, recovering, and hardening production systems |
-| [**agent-postmortems**](https://github.com/swarmproof/agent-postmortems) | A structured incident database + post-mortem standard for real agent failures in the wild |
-| [**costbomb**](https://github.com/swarmproof/costbomb) | Denial-of-wallet fuzzing — find the inputs that make your agent spend $500 to answer a $0.05 question |
-| [**exactly-once**](https://github.com/swarmproof/exactly-once) | Idempotency middleware so agent side-effects — payments, emails, onchain txs — fire exactly once |
-
-Applied case study: [**cairn-protocol**](https://github.com/swarmproof/cairn-protocol) — state-recovery for agents.
+**Applied research:** [**cairn-protocol**](https://github.com/swarmproof/cairn-protocol) — checkpoint and recovery protocol for AI agents (ERC proposal, live on Base Sepolia testnet).
 
 ## Where to start
 
-- **Mapping the space?** → start at [awesome-agent-reliability](https://github.com/swarmproof/awesome-agent-reliability).
-- **Studying real agent failures?** → browse [agent-postmortems](https://github.com/swarmproof/agent-postmortems).
-- **Agents that move money?** → drop in [exactly-once](https://github.com/swarmproof/exactly-once) and fuzz spend with [costbomb](https://github.com/swarmproof/costbomb).
+- **Mapping the field?** Start at [awesome-agent-reliability](https://github.com/swarmproof/awesome-agent-reliability) and its failure-mode index.
+- **Investigating real failures?** Browse the [agent-postmortems archive](https://swarmproof.github.io/agent-postmortems/archive/) or consume the structured JSON feeds.
+- **Protecting side-effects and spend?** Pair [exactly-once](https://github.com/swarmproof/exactly-once) for idempotency with [costbomb](https://github.com/swarmproof/costbomb) for denial-of-wallet fuzzing.
 
-## Principles
+## Engineering principles
 
-**Provider-agnostic** (any OpenAI-compatible endpoint + Anthropic SDK, local-model friendly) · **honest over impressive** (we document the boundaries of our guarantees) · **watchable & reproducible** (seedable runs, screenshot-worthy reports) · **open-source licensed** (Apache-2.0, MIT, and CC0-1.0).
+- **Provider-agnostic** — works with OpenAI-compatible endpoints, Anthropic SDKs, and local models.
+- **Honest over impressive** — every tool documents the exact boundaries of its guarantees.
+- **Reproducible by default** — versioned schemas, seedable runs, and verifiable outputs.
+- **Openly licensed** — Apache-2.0, MIT, and CC0-1.0 / CC-BY-4.0 across code and datasets.
 
-<p align="center"><sub>Contributions welcome — every repo ships with seeded <code>good-first-issue</code>s.</sub></p>
+<p align="center"><sub>Contributions welcome — look for <code>good-first-issue</code> labels across repositories.</sub></p>
