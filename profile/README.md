@@ -13,8 +13,6 @@
 | [**costbomb**](https://github.com/swarmproof/costbomb) | Denial-of-wallet fuzzing for AI agents — hunts inputs that trigger runaway spend and gates CI on cost regressions | Apache-2.0 |
 | [**exactly-once**](https://github.com/swarmproof/exactly-once) | Idempotency middleware for agent side-effects so payments, emails, and external writes execute at most once | MIT |
 
-**Applied research:** [**cairn-protocol**](https://github.com/swarmproof/cairn-protocol) — checkpoint and recovery protocol for AI agents (ERC proposal, live on Base Sepolia testnet).
-
 ## Where to start
 
 - **Mapping the field?** Start at [awesome-agent-reliability](https://github.com/swarmproof/awesome-agent-reliability) and its failure-mode index.
