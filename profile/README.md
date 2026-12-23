@@ -1,6 +1,7 @@
 <h1 align="center">Swarm Proof</h1>
 <p align="center"><strong>Open-source reliability infrastructure for autonomous AI agents.</strong></p>
 <p align="center"><em>Evaluating, bounding, and learning from real agent failures — before autonomous systems meet production money and data.</em></p>
+<p align="center"><a href="https://swarm-proof.com/">Official website</a></p>
 
 ---
 
